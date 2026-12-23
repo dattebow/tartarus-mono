@@ -12,6 +12,12 @@ Dark mode only.
 - Closed sidebar slides out when you hover the left edge (desktop)
 - Phone layer (1.4.0): flat bottom bar, square drawer, 44px touch rows, tags that never break mid-word, tables that scroll sideways
 - Tablet keeps the desktop layout
+- Checklists: the next open step is highlighted, and each list counts itself
+- Ticked items shrink to one line and open on hover (desktop)
+- Tables with thin rows, small labels and a highlighted row
+- Links to notes that do not exist yet are grey
+- PDF export in black on white
+- Small word count in the corner
 
 ## Install
 
